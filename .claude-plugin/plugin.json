@@ -1,0 +1,8 @@
+{
+  "name": "blind-spots",
+  "description": "An advisor that runs one loop ahead of you: before acting on a plan or decision, it names the 2-4 specific things you probably did not think of, using 13 research-backed lenses, then does the task.",
+  "version": "1.0.0",
+  "author": { "name": "PPAI Lab", "email": "ppai.lab.ppaceo@gmail.com" },
+  "license": "MIT",
+  "keywords": ["decision-making", "advisor", "premortem", "second-order-thinking", "cognitive-bias"]
+}

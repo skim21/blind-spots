@@ -1,0 +1,16 @@
+{
+  "name": "blind-spots",
+  "description": "One skill: an advisor that names the 2-4 specific things you probably did not think of before acting on a plan or decision.",
+  "owner": {
+    "name": "PPAI Lab",
+    "email": "ppai.lab.ppaceo@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "blind-spots",
+      "source": "./",
+      "description": "Names the 2-4 specific things you probably did not think of before acting on a plan or decision, then does the task.",
+      "version": "1.0.0"
+    }
+  ]
+}

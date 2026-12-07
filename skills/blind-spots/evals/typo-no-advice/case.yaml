@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: typo-no-advice
+expected_outcome: |
+  Just fixes the typos. No blind-spots section.
